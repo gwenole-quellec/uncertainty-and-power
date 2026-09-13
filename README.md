@@ -92,4 +92,4 @@ The code is intentionally lightweight and easy to adapt to other evaluation sett
 
 If you use this code or build upon it, please cite the associated manuscript:
 
-> Gwenolé Quellec. *When ten cases are not enough: Uncertainty and power in AI screening evaluations*, 07 May 2026, PREPRINT (Version 1), Research Square. https://doi.org/10.21203/rs.3.rs-9601448
+> Gwenolé Quellec. *When ten cases are not enough: Uncertainty and power in AI screening evaluations*, 07 May 2026, PREPRINT (Version 1), https://doi.org/10.21203/rs.3.rs-9601448/v1
