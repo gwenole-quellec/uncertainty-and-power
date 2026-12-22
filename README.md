@@ -93,3 +93,7 @@ The code is intentionally lightweight and easy to adapt to other evaluation sett
 If you use this code or build upon it, please cite the associated manuscript:
 
 > Gwenolé Quellec. *When ten cases are not enough: Uncertainty and power in AI screening evaluations*, 07 May 2026, PREPRINT (Version 1), https://doi.org/10.21203/rs.3.rs-9601448/v1
+
+## 🔁 Independent rerun.
+
+In November 2026, the [Journal of Reproducible Health Sciences (FAIR Press Journals)](https://jrephealth.fairpressjournals.com/) independently reran the `simulate_binomial_uncertainty` function in `uncertainty-sens-spec.py` using Python 3, for sample sizes of 10, 50, and 100 positive cases. The resulting confidence interval widths matched those reported in version 1 of this preprint. The statistical power simulations were not rerun.
