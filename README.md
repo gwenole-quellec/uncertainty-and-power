@@ -94,3 +94,5 @@ If you use this code or build upon it, please cite the associated manuscript:
 ## Independent rerun.
 
 In November 2026, the [Journal of Reproducible Health Sciences (FAIR Press Journals)](https://jrephealth.fairpressjournals.com/) independently reran the `simulate_binomial_uncertainty` function in `uncertainty-sens-spec.py` using Python 3, for sample sizes of 10, 50, and 100 positive cases. The resulting confidence interval widths matched those reported in version 1 of this preprint. The statistical power simulations were not rerun.
+
+License: [MIT](LICENSE).
